@@ -44,10 +44,13 @@
 * Owner's Review: I can post a review for a gallery I've created if I've visited it. The review should be marked as the owner's review.
 * View Reviews: As any user, I will see reviews on the gallery detail page.
 
+# Visited Galleries:
+
+* Review Galleries: As a logged-in user, I can add a gallery to visited list. I can also delete gallery from visited list.
 
 ***
 
-# Plans and Visits:
+# Bonus: Plan visit:
 
 * Plan Visits: As a logged-in user, I want to plan my future gallery visits. I should specify the visit date and add notes for each plan. Errors in my input data should be visible during the planning process.
 * Redirect After Planning: After successfully creating a visit plan, I should be directed to the "My Visits" page.
