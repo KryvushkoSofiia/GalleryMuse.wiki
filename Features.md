@@ -53,7 +53,25 @@ Users can delete their own reviews.
 
 ***
 
-# MVP 4: Plans and Visits (In progress)
+# MVP 4: Visited galleries ()
+
+### Create (C): 
+Logged-in users can add already visited gallery to visited list.
+
+### Read (R): 
+Users can view a list of visited galleries.
+
+### Delete (D): 
+Users can remove galleries from their visited list.
+
+***
+
+# Bonus Feature: 
+
+### Gallery Search:
+Users can utilize a search bar on the main page to search for galleries by art movement or artist.
+
+# MVP 4: Plan visit (In progress)
 
 ### Create (C): 
 Logged-in users can plan their future gallery visits. They can specify the date they intend to visit and add notes or comments to remind themselves of the plans.
@@ -66,11 +84,3 @@ Users can update the status of galleries in their planned visit list, marking wh
 
 ### Delete (D): 
 Users can remove galleries from their planned visit list.
-
-
-***
-
-# Bonus Feature: 
-
-### Gallery Search:
-Users can utilize a search bar on the main page to search for galleries by art movement or artist.
