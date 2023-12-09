@@ -53,7 +53,7 @@ Users can delete their own reviews.
 
 ***
 
-# MVP 4: Visited galleries ()
+# MVP 4: Visited galleries:
 
 ### Create (C): 
 Logged-in users can add already visited gallery to visited list.
